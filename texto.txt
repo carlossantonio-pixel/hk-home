@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Editor Visual</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h2>Editor Visual do Site</h2>
+<p>Arraste texto ou imagens para editar qualquer seção!</p>
+<div id="editorArea">
+  <iframe id="siteFrame" src="index.html" width="100%" height="600px"></iframe>
+</div>
+
+<script>
+const frame = document.getElementById("siteFrame");
+frame.onload = () => {
+  const doc = frame.contentDocument;
+  doc.body.contentEditable = true;
+  doc.body.style.border = "2px solid #f60";
+};
+</script>
+</body>
+</html>

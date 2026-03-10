@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Painel de Administração</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h2>Login do Painel</h2>
+<form id="loginForm">
+  <label>Usuário:</label><br>
+  <input type="text" id="user"><br><br>
+  <label>Senha:</label><br>
+  <input type="password" id="pass"><br><br>
+  <button type="submit">Entrar</button>
+</form>
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  const u = document.getElementById("user").value;
+  const p = document.getElementById("pass").value;
+  if(u === "HKHOMESOLUTIONS" && p === "123"){
+    window.location = "editor.html";
+  } else {
+    alert("Credenciais incorretas!");
+  }
+});
+</script>
+</body>
+</html>
